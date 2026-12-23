@@ -1,0 +1,48 @@
+Summary,Issue key,Issue id,Issue Type,Status,Project key,Project name,Project type,Project lead,Project lead id,Priority,Reporter,Reporter Id,Creator,Creator Id,Updated,Description,Custom field (Rank),Sprint,Status category,Status category changed
+"Login takes about 8 seconds 
+for performance_glitch_user",QT-3,10027,Bug,To Do,QT,QA testing,software,Sandhya Basnet,"712020:2b4d5625-122e-467f-
+a34da0874c9793e7",Medium,Sandhya Basnet,712020:2b4d5625-122e-467f-a34d-a0874c9793e7,Sandhya Basnet,"712020:2b4d5625-122e-467f-
+a34d-a0874c9793e7",12/23/2026 12:55,"Test Case ID: TC_Checkout_16
+Environment: Chrome, Windows 11
+
+Preconditions:
+Login should take 3 seconds to login the page.
+
+Expected: Product page loads within 3 seconds.
+Actual: ""Thank you for your order!"" is displayed.",0|i00027:,QT Sprint 1,To Do,12/19/2026 17:11
+"Postal code field accepts 
+letters",QT-2,10026,Bug,To Do,QT,QA testing,software,Sandhya Basnet,712020:2b4d5625-122e-467f-a34d-a0874c9793e7,Low,Sandhya Basnet,712020:2b4d5625-122e-467f-a34d-a0874c9793e7,Sandhya Basnet,712020:2b4d5625-122e-467f-a34d-a0874c9793e7,12/23/2026 12:52,"Test Case ID: TC_Checkout_15
+Environment: Chrome, Windows 11
+
+Preconditions:
+Postal code field accepts letters.
+
+Steps to reproduce:
+
+# Click the cart icon.
+# Click checkout.
+# Enter First name: John, Last name: Smith, Postal code: abcde
+# Click continue, then finish
+
+Expected: An error message is shown; checkout does not continue.
+Actual: ""Thank you for your order!"" is displayed.
+
+!image-20261223-063807.png|width=548,alt=""image-20261223-063807.png""!",0|i00022:,QT Sprint 1,To Do,12/19/2026 17:10
+"Order can be placed with 
+empty cart",QT-1,10025,Bug,To Do,QT,QA testing,software,Sandhya Basnet,712020:2b4d5625-122e-467f-a34d-a0874c9793e7,High,Sandhya Basnet,712020:2b4d5625-122e-467f-a34d-a0874c9793e7,Sandhya Basnet,712020:2b4d5625-122e-467f-a34d-a0874c9793e7,12/23/2026 12:17,"Test Case ID: TC_Checkout_14
+Environment: Chrome, Windows 11
+
+Preconditions:
+User is login and is on the cart page which is empty.
+
+Steps to reproduce:
+
+# Click the cart icon.
+# Click checkout.
+# Enter First name: John, Last name: Smith, Postal code:12345
+# Click continue, then finish
+
+Expected: Checkout is blocked, or a message says the cart is empty; no order is created.
+Actual: ""Thank you for your order!"" is displayed.
+
+!image-20261223-062517.png|width=548,alt=""image-20261223-062517.png""!",0|i0001p:,QT Sprint 1,To Do,12/19/2026 19:23
