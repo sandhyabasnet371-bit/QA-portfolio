@@ -1,0 +1,138 @@
+Module Name,Test Execution,,,,,,,,,,,,,,,,
+Created by,Sandhya Basnet ,,,,,,,,,,,,,,,,
+Creation date,12/20/2026,,,,,,,,,,,,,,,,
+Review By,Self Review,,,,,,,,,,,,,,,,
+Review Date,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,
+Test Scenario ID,Test Scenario Description,Test Case ID,Test Case Description,Pre condition,Test Steps,Test Data,Expected Result ,Post condition,Actual Result,Severity,Priority,Test type,Bug ID,Status,Executed By,Executed Date,Comments (if any)
+TS_TE_01,Verify the Signup process,TC_Signup_001,"Signup with valid name, email and account details.",User is on the signup page.,"1. Open the Website/App.
+2. Enter name and email under ""New user Signup"".
+3. Click signup.
+4. Enter the address information.
+5. Click Create Account.","1. Open the Automation 
+Exercise.
+2.Enter your valid email and Name.
+3. Enter your address information.",Account Created! page is displayed.,New user account exists.,Account Created.,,,Functional,,Pass,"Sandhya 
+ID:001",12/20/2026,Country dropdown only offers a few countries.
+TS_TE_02,Verify the Login process,TC_Login_002,"Login the website with 
+valid credential.",User is on the login page.,"1. Open the Website/App.
+2. Enter valid Credential.
+3. Click Login.","1. Open the Automation 
+Exercise.
+2.Enter your valid Email address aand Password.
+3. Click Login.
+",Logged in as "name",User session is active.,User are on the page of Automation Exercise.,,,Functional,,Pass,"Sandhya 
+ID:001",12/20/2026,
+TS_TE_02,Verify the Login process,TC_Login_003,"Login the website with 
+invalid credential.",User is on the login page.,"1. Open the Website/App.
+2. Enter invalid Credential.
+3. Click Login.","1. Open the Automation Exercise.
+2. Enter your invalid Email Address or Password.
+3. Click login.","User stays on the login
+page.","User session is not 
+active.",Your email or password is incorrect!,,,Negative,,Pass,"Sandhya 
+ID:001",12/20/2026,
+TS_TE_03,Verify the Purchase process,TC_Purchase_004,Add items to the cart.,The product page is open.,"1. Login the website.
+2. Click ""here"" to add in the cart.
+3. Search product.","1. Login the website with valid Email and Username.
+2. Click ""here"".
+3. You will be in the product page.
+4. User will see category, brands and discover more in that page click as per requirement.
+5. Search for the items.
+6. Add to the cart.",Your product has been added to the cart.,"User add item to the 
+cart.",Your product has been added to the cart.,,,Functional,,Pass,"Sandhya 
+ID:001",12/21/2026,
+TS_TE_03,Verify the Purchase process,TC_Purchase_005,Add multiple items to the cart.,User is on the logged in and the producr page is open.,"1. Login the website.
+2. Click ""here"" to add in the cart.
+4. Search product.","1. Login the website with valid Email and Username.
+2. Click ""here"".
+3. You will be in the products page.
+4. User will see category, brands and discover more in that page click as per requirement.
+5. Search for the items.
+6. Add items to the cart.","User can add multiple 
+items to the cart.","User add item to the 
+cart.",Your product has been added to the cart.,,,Functional,,Pass,"Sandhya 
+ID:001",12/21/2026,
+TS_TE_04,Verify the Checkout process,TC_Checkout_006,Checkout with valid details.,Cart has atleast 1 item.,"1. Go to the Cart section.
+2. Click Proceed To 
+Checkout.
+3. Click Place Order.","1. Go to the Cart section.
+2. Click Proceed To Checkout.
+3. Review your delivery address, billing address and Order.
+4.Click place Order.","User will be in the 
+Payment Section.","User is in the Payment 
+Section.","User are on the page 
+of Payment.",,,Functional,,Pass,"Sandhya 
+ID:001",12/21/2026,
+TS_TE_05,Verify the Payment process,TC_Payment_007,Payment with valid detail.,User is on the payment page.,"1. User is on the payment 
+section.
+2.Give valid details for your payment.
+3. Click Pay and confirm 
+Order.","1. User is on the payment 
+section.
+2.Give valid details for your payment.
+3. Click Pay and confirm 
+Order.",User will be able to pay.,"User order will be 
+placed.","Congratulations! 
+Your order has
+been confirmed!",,,Functional,,Pass,"Sandhya 
+ID:001",12/21/2026,
+TS_TE_06,Verify the Logout process,TC_Logout_008,Logout after purchasing item,User is logged in and has placed an order.,"1.Login the website.
+2.Add items and successful 
+purchase.
+3. Click Logout","1. Login the website with valid Email and Username.
+2. Add items to the cart.
+3. Give payment details.
+4. Click logout.",User is able to logout.,User session is ended.,"User is on the login 
+page.",,,Functional,,Pass,"Sandhya 
+ID:001",12/21/2026,
+TS_TE_01,Verify the Signup process,TC_Signup_009,"Signup with an already 
+registered email",User is on the signup page.,"1. Open the Website/App.
+2. Enter already registered name and email under ""New user Signup"".
+3. Click signup.
+","1. Open the Automation 
+Exercise.
+2.Enter your registered email and Name.
+3. Click Signup.",User cannot Signup.,"No duplicate account is 
+created.",Email Address already exists!,,,Negative,,Pass,"Sandhya 
+ID:001",12/21/2026,
+TS_TE_01,Verify the Signup process,TC_Signup_010,Signup with a blank name,User is on the signup page.,"1. Open the Website/App.
+2. Enter blank name and email under ""New user Signup"".
+3. Click signup.
+","1. Open the Automation 
+Exercise.
+2.Enter Email and blank Name.
+3. Click Signup.",User cannot Signup.,No account is created.,"Please fill out this 
+field! (Name)",,,Negative,,Pass,"Sandhya 
+ID:001",12/21/2026,
+TS_TE_02,Verify the Login process,TC_Login_011,Login with a blank email,User is on the login page.,"1. Open the Website/App.
+2. Enter one of empty Credential.
+3. Click Login.","1. Open the Automation 
+Exercise.
+2.Enter your blank email and valid Name.
+3. Enter your address information.",User cannot login.,No session is created.,"Please fill out this 
+field!(Email Address)",,,Negative,,Pass,"Sandhya 
+ID:001",12/21/2026,
+TS_TE_04,Verify the Checkout process,TC_Checkout_012,Checkout with an empty cart.,User is on the empty cart page.,"1. Login the App
+2. Go to the Cart Page.
+3. Checkout the app.","1. Login the App.
+2. Go to the Cart Page.
+3. Click Add to cart.
+4. Click View Cart.
+5. Click ""cross"" icon.
+","User is logged in and cart 
+is empty.",No order is created.,"User is back on the 
+Cart page.",,,Negative,,Pass,"Sandhya 
+ID:001",12/21/2026,
+TS_TE_04,Verify the Payment process,TC_Payment_013,"Payment with a blank card 
+number.",User is on the payment page.,"1. User is on the payment 
+section.
+2.Give blank card number for your payment.
+3. Click Pay and confirm 
+Order.","1. User is on the payment 
+section.
+2.Give blank card number for your payment.
+3. Click Pay and confirm 
+Order.",User cannot pay.,Cart is unchanged.,"Please fill out this 
+field!(Card Number)",,,Negative,,Pass,"Sandhya 
+ID:001",12/21/2026,

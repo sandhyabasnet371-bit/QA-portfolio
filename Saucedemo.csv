@@ -1,0 +1,134 @@
+Module Name,Test Execution,,,,,,,,,,,,,,,,
+Created by,Sandhya Basnet ,,,,,,,,,,,,,,,,
+Creation date,12/20/2026,,,,,,,,,,,,,,,,
+Review By,Self Review,,,,,,,,,,,,,,,,
+Review Date,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,
+Test Scenario ID,Test Scenario Description,Test Case ID,Test Case Description,Pre condition,Test Steps,Test Data,Expected Result ,Post condition,Actual Result,Severity,Priority,Test type,Bug ID,Status,Executed By,Executed Date,Comments (if any)
+TS_TE_001,Verify the login process.,TC_Login_01,Login with valid username and password,User is on the login page.,"1. Open the website.
+2. Enter username and password.
+3.Click login.","""standard_user"" as username and ""secret_sauce"" as password.
+","User should be able 
+to login.",User session is active.,"User is on the 
+product page.",,High,Functional,,Pass,"Sandhya
+ID:001",12/22/2026,
+TS_TE_001,Verify the login process.,TC_Login_02,Login with valid username and wrong password,User is on the login page.,"1. Open the website.
+2. Enter username and  wrong password.
+3.Click login.",Enter "standard_user" as username and "wrong123" as wrong password.,User cannot login the page.,No session is created.,"Epic sadface: Username and password do not match any user in this service
+",,High,Negative,,Pass,"Sandhya
+ID:001",12/22/2026,
+TS_TE_001,Verify the login process.,TC_Login_03,Login with blank username and valid password,User is on the login page.,"1. Open the website.
+2. Enter blank username and valid password.
+3.Click login.","Enter nothing in username and ""secret_sauce"" as valid password.
+",User cannot login the page.,"User session is not 
+active.","Epic sadface: 
+Username is required",,High,Negative,,Pass,"Sandhya
+ID:001",12/22/2026,
+TS_TE_002,Verify the products process.,TC_Products_04,Sort the product by high to low price.,"User is on the product 
+page.","1. Login the page.
+2.Sort the product by price.
+",Sort the product from high to low price by clicking filter icon in the left upper side.,"User sorted the 
+item from high to low.",None,"Products are 
+shortlisted in high to low range.",,Medium,Functional,,Pass,"Sandhya
+ID:001",12/22/2026,
+TS_TE_002,Verify the products process.,TC_Products_05,Sort the product by low to high price.,"User is on the product 
+page.","1. Login the page.
+2.Sort the product by price.
+",Sort the product from low to high price by clicking filter icon in the left upper side.,"User sorted the 
+item from low to high.",None,"Products are 
+shortlisted in low to high range.",,Medium,Functional,,Pass,"Sandhya
+ID:001",12/22/2026,
+TS_TE_002,Verify the products process.,TC_Products_06,Sort the product with Name.,"User is on the product 
+page.","1. Login the page.
+2.Sort the product by Name.
+",Sort the product from (A-Z)Name by clicking filter icon in the left upper side.,"User sorted the 
+item from A to Z.",None,"Products are 
+shortlisted from 
+A to Z.",,Medium,Functional,,Pass,"Sandhya
+ID:001",12/22/2026,
+TS_TE_002,Verify the products process.,TC_Products_07,"Sort the product with
+Name.","User is on the product 
+page.","1. Login the page.
+3.Sort the product by Name.
+",Sort the product from (Z-A)Name by clicking filter icon in the left upper side.,"User sorted the 
+item from Z to A.",None,"Products are 
+shortlisted from to Z to A.",,Medium,Functional,,Pass,"Sandhya
+ID:001",12/22/2026,
+TS_TE_003,Verify the Purchase process.,TC_Purchase_08,Add 1 item to the cart.,"User is on the product 
+page.","1.login the page.
+2. Add item to the cart.",Add the product with name you want add in the cart.,Cart icon shows 1 and the button changes to remove.,Cart contains 1 item.,"The button changed to Remove, and the cart icon shows 1.",,Medium,Functional,,Pass,"Sandhya
+ID:001",12/22/2026,
+TS_TE_003,Verify the Purchase process.,TC_Purchase_09,Add multiple item to the cart.,"User is on the product 
+page.","1. Login the page.
+2. Add multiple items to the cart.",Add the multiple product with name you want add in the cart.,"User added multiple 
+item to the cart.","Cart contains multiple 
+items.","The button changed 
+to Remove, and the cart icon shows 4.",,Medium,Functional,,Pass,"Sandhya
+ID:001",12/22/2026,
+TS_TE_003,Verify the Purchase process.,TC_Purchase_10,Remove an item from the cart.,User is on the cart page.,"1. Login the page.
+2. Delete the items from the cart.",Delete product with name you want delete from the cart.,"User remove items 
+from the cart.","Items are removed from 
+cart.",Cart icon changed from 4 to 3; the item is no longer listed,,Medium,Functional,,Pass,"Sandhya
+ID:001",12/22/2026,
+TS_TE_004,Verify the checkout process.,TC_Checkout_11,Checkout with valid details,User is on the cart page.,"1. Click Checkout.
+2. Give valid information.
+3. Click continue. ","Enter Valid First Name, Last Name and Postal Code.",A confirmation page says the order is complete.,"User is on the page 
+Checkout:Overview","Thank you for your 
+order!",,Medium,Functional,,Pass,"Sandhya
+ID:001",12/22/2026,
+TS_TE_004,Verify the checkout process.,TC_Checkout_12,"Checkout with blank first
+name.",User is on the cart page.,"1. Click Checkout.
+2. Give empty first name.
+3. Click continue. ","Enter Empty First Name,valid Last Name and Postal Code
+.","User cannot 
+Checkout.",User Checkout session is not activated.,"Error: First Name is 
+required.",,Medium,Negative,,Pass,"Sandhya
+ID:001",12/22/2026,
+TS_TE_005,Verify the Logout process.,TC_Logout_13,"Logout after successful 
+purchase.","User is on the Checkout: 
+Complete page.","1.Click three line from the left upper side.
+2. Click Logout.","After finishing Click three line from left upper side.
+
+",User logout the page,"User logout session is
+ fulfilled.","User is back on 
+Login page.",,Medium,Functional,,Pass,"Sandhya
+ID:001",12/22/2026,
+TS_TE_004,Verify the checkout process.,TC_Checkout_14,Checkout with an empty cart.,User is logged in; cart is empty,"1. Click cart icon.
+2. Click Checkout.
+3. Give valid information.
+4.Click continue.","Enter""John"" as First Name, ""Smith"" Last 
+Name and '12345' as 
+zip code.",Checkout is blocked.,No order is created.,"Thank you for your 
+order!",Medium,High,Functional,QT-1,Fail,"Sandhya
+ID:001",12/23/2026,"
+Fail, see QT-1 "
+TS_TE_004,Verify the checkout process.,TC_Checkout_15,"Checkout with letters in the 
+postal code.","User is logged in;cart has 1 
+item.","1.Click checkout.
+2. Give valid first and last name and invalid zip code.
+3. Click continue.","Enter""John"" as First Name, ""Smith"" Last 
+Name and 'abcde' as 
+zip code.",Checkout is blocked.,No order is created.,"Thank you for your 
+order!",Low,Low,Negative,QT-2,Fail,"Sandhya
+ID:001",12/23/2026,"Fail, see QT-2"
+TS_TE_001,Verify the Login process.,TC_Login_16,"Check Login speed with 
+another username.",User is on the login page.,"1. Open the website.
+2. Enter username and password.
+3.Click login.","""performance_glitch_user"" as username and ""secret_sauce"" as password.
+","User should be able 
+to login in 3 seconds.",User session is active.,Products page loaded in about 8 seconds.,Medium,Medium,Performance,QT-3,Fail,"Sandhya
+ID:001",12/23/2026,"User should login 3 seconds but it takes 8 seconds.  Fail, see QT-3"
+TS_TE_003,Verify the purchase process.,TC_Purchase_17,"Add item, logout and then 
+login the page.",User is on the product page.,"1. Add items to the cart.
+2. Click Cart icon.
+3. Click third line which is on the left upper side.
+4. Click logout.
+5. Login the app.","Enter ""standard_user"" 
+as username and 
+""secret_sauce"" as 
+password.",The cart still contains the items added before logout.,"User is on the product 
+page.","User see the items 
+that is selected 
+earlier",,Medium,Functional,,Pass,"Sandhya
+ID:001",12/23/2026,
+,,,,,,,,,,,,,,,,,
