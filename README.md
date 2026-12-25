@@ -19,3 +19,8 @@ Excel (test cases and execution), Jira (bug tracking), Chrome
 
 ## Skills shown
 Test case design, test execution, bug reporting, negative and edge-case testing
+
+## Jira work
+- Stories: QT-7 (Login), QT-8 (Checkout), with acceptance criteria
+- Bugs: QT-1, QT-2 (linked to QT-8) and QT-3 (linked to QT-7)
+- Files: Jira_Bugs_and_Stories.csv, Jira_Stories.md, Screenshots
