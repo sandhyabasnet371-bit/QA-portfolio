@@ -1,0 +1,68 @@
+Summary,Issue key,Issue id,Issue Type,Status,Project key,Project name,Project type,Project lead,Project lead id,Priority,Reporter,Reporter Id,Creator,Creator Id,Votes,Description,Watchers,Watchers Id,Inward issue link (Relates),Inward issue link (Relates),Outward issue link (Relates),Custom field (Rank),Sprint,Status category,Status category changed
+"Checkout and place an
+ order",QT-8,10064,Story,To Do,QT,QA testing,software,Sandhya Basnet,"712020:2b4d5625-
+122e-467f-a34d-a0874c9793e7",Medium,Sandhya Basnet,"712020:2b4d56
+25-122e-467f-a34da0874c9793e7",Sandhya Basnet,"712020:2b4d56
+25-122e-467f-a34da0874c9793e7",0,"As a shopper, I want to check out my cart
+so that I can place an order.
+
+Acceptance criteria:
+AC1: Valid details place the order and show a confirmation page.
+AC2: A blank required field shows an error message and the order is not placed.
+AC3: An empty cart cannot be checked out.
+AC4: A postal code with letters is rejected.",Sandhya Basnet,"712020:2b4d5625-122e-
+467f-a34d-a0874c9793e7",QT-2,QT-1,,0|i0002i:,QT Sprint 1,To Do,12/25/2026 12:26
+Login with username and password,QT-7,10063,Story,To Do,QT,QA testing,software,Sandhya Basnet,712020:2b4d5625-122e-467f-a34d-a0874c9793e7,Medium,Sandhya Basnet,712020:2b4d5625-122e-467f-a34d-a0874c9793e7,Sandhya Basnet,712020:2b4d5625-122e-467f-a34d-a0874c9793e7,0,"As a registered shopper, I want to log in with my username and password
+so that I can view products and place orders.
+
+Acceptance criteria:
+AC1: A valid user is taken to the Products page.
+AC2: A wrong password shows an error message and the user stays on the login page.
+AC3: A blank username shows an error message and the user stays on the login page.
+AC4: A locked-out user cannot log in and sees an error message.
+AC5: Login completes within 3 seconds.",Sandhya Basnet,712020:2b4d5625-122e-467f-a34da0874c9793e7,QT-3,,,0|i00029:,QT Sprint 1,To Do,12/25/2026 12:14
+Login takes about 8 seconds for performance_glitch_user,QT-3,10027,Bug,To Do,QT,QA testing,software,Sandhya Basnet,712020:2b4d5625-122e-467f-a34d-a0874c9793e7,Medium,Sandhya Basnet,712020:2b4d5625-122e-467f-a34d-a0874c9793e7,Sandhya Basnet,712020:2b4d5625-122e-467f-a34d-a0874c9793e7,0,"Test Case ID: TC_Checkout_16
+Environment: Chrome, Windows 11
+
+Preconditions:
+Login should take 3 seconds to login the page.
+
+Expected: Product page loads within 3 seconds.
+Actual: ""Thank you for your order!"" is displayed.",Sandhya Basnet,"712020:2b4d5625-122
+e-467f-a34d-a0874c9793e7",,,QT-7,0|i00027:,QT Sprint 1,To Do,12/19/2026 17:11
+Postal code field accepts letters,QT-2,10026,Bug,To Do,QT,QA testing,software,Sandhya Basnet,712020:2b4d5625-122e-467f-a34d-a0874c9793e7,Low,Sandhya Basnet,712020:2b4d5625-122e-467f-a34d-a0874c9793e7,Sandhya Basnet,712020:2b4d5625-122e-467f-a34d-a0874c9793e7,0,"Test Case ID: TC_Checkout_15
+Environment: Chrome, Windows 11
+
+Preconditions:
+Postal code field accepts letters.
+
+Steps to reproduce:
+
+# Click the cart icon.
+# Click checkout.
+# Enter First name: John, Last name: Smith, Postal code: abcde
+# Click continue, then finish
+
+Expected: An error message is shown; checkout does not continue.
+Actual: ""Thank you for your order!"" is displayed.
+
+!image-20261223-063807.png|width=548,alt=""image-20261223-063807.png""!",Sandhya Basnet,"712020:2b4d5625-122e-
+467f-a34d-a0874c9793e7",,,QT-8,0|i00022:,QT Sprint 1,To Do,12/19/2026 17:10
+Order can be placed with empty cart,QT-1,10025,Bug,To Do,QT,QA testing,software,Sandhya Basnet,712020:2b4d5625-122e-467f-a34d-a0874c9793e7,High,Sandhya Basnet,712020:2b4d5625-122e-467f-a34d-a0874c9793e7,Sandhya Basnet,712020:2b4d5625-122e-467f-a34d-a0874c9793e7,0,"Test Case ID: TC_Checkout_14
+Environment: Chrome, Windows 11
+
+Preconditions:
+User is login and is on the cart page which is empty.
+
+Steps to reproduce:
+
+# Click the cart icon.
+# Click checkout.
+# Enter First name: John, Last name: Smith, Postal code:12345
+# Click continue, then finish
+
+Expected: Checkout is blocked, or a message says the cart is empty; no order is created.
+Actual: ""Thank you for your order!"" is displayed.
+
+!image-20261223-062517.png|width=548,alt=""image-20261223-062517.png""!",Sandhya Basnet,"712020:2b4d5625-122e-
+467f-a34d-a0874c9793e7",,,QT-8,0|i0001p:,QT Sprint 1,To Do,12/19/2026 19:23
